@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/agentos-profile-banner.svg" alt="AgentOS / AgentOStudio - Fabio Brito" width="100%" />
+  <img src="./assets/agentos-profile-banner.svg" alt="AgentOStudio - Fabio Brito" width="100%" />
 </p>
 
 <h1 align="center">Fabio Brito | AgentOS / AgentOStudio</h1>
