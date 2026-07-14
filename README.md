@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.agentostudio.com.br/" target="_blank">
-    <img src="./assets/agentostudio-profile-banner.svg" alt="AgentOStudio — Fábio Brito" width="100%" />
+    <img src="./assets/agentostudio-profile-banner.svg" alt="Fábio Brito — AgentOStudio" width="100%" />
   </a>
 </p>
 
@@ -9,6 +9,18 @@
 <p align="center">
   <strong>Empreendedor, gestor educacional e criador de soluções digitais aplicadas a problemas reais.</strong>
 </p>
+
+<details>
+  <summary><strong>🧭 Explorar o perfil</strong></summary>
+  <br>
+
+  - [Conheça minha atuação](#01--sobre-mim)
+  - [Veja o projeto principal](#03--projeto-principal)
+  - [Explore o ecossistema](#04--ecossistema-em-desenvolvimento)
+  - [Consulte as tecnologias](#05--tecnologias-que-utilizo)
+  - [Acesse os canais de contato](#09--contato-e-presença-digital)
+
+</details>
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
@@ -240,6 +252,12 @@ flowchart LR
 ---
 
 ## `08` — Visão do AgentOStudio
+
+<p align="center">
+  <a href="https://www.agentostudio.com.br/">
+    <img src="./assets/principal.png" alt="Ecossistema conectado AgentOStudio" width="100%">
+  </a>
+</p>
 
 > Aproximar tecnologia avançada de escolas, pequenos negócios e organizações que precisam de soluções práticas, mas não possuem uma equipe própria de desenvolvimento.
 
