@@ -122,6 +122,18 @@ Transformar uma solução criada para uma necessidade concreta em um produto org
 
 ## `04` — Ecossistema em desenvolvimento
 
+### Projetos públicos em destaque
+
+| Projeto | Utilidade |
+|---|---|
+| [AgentOS Mobile Kit](https://github.com/fabiobrito01/AgentOS-Mobile-Kit) | Ambiente profissional para Termux e Android |
+| [AgentOS Windows Toolkit](https://github.com/fabiobrito01/agentos-windows-toolkit) | Automação, manutenção e diagnóstico do Windows |
+| [AgentOS Local AI](https://github.com/fabiobrito01/agentos-local-ai-starter) | Assistente local e privado integrado ao Ollama |
+| [AgentOS Business Toolkit](https://github.com/fabiobrito01/agentos-business-toolkit) | Clientes e vendas offline para pequenos negócios |
+| [AgentOS Project Health](https://github.com/fabiobrito01/agentos-project-health) | Auditoria objetiva da qualidade de repositórios |
+| [AgentOS Secret Guard](https://github.com/fabiobrito01/agentos-secret-guard) | Detecção local de tokens e chaves antes do commit |
+| [AgentOS API Watch](https://github.com/fabiobrito01/agentos-api-watch) | Monitoramento leve de sites e APIs |
+
 <details>
   <summary><strong>🏫 Gestão de Rotinas Escolares</strong></summary>
   <br>
