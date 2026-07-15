@@ -4,6 +4,17 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://fabiobrito01.github.io/agentostudio-product-demos/">
+    <img src="https://raw.githubusercontent.com/fabiobrito01/agentostudio-product-demos/main/public/agentostudio-demo-banner.svg" alt="Experimente as demonstrações interativas AgentOStudio" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://fabiobrito01.github.io/agentostudio-product-demos/"><img src="https://img.shields.io/badge/DESTAQUE-EXPERIMENTE_OS_PRODUTOS-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Experimentar produtos AgentOStudio"></a>
+  <a href="https://github.com/fabiobrito01/agentostudio-product-demos"><img src="https://img.shields.io/badge/GITHUB-VER_REPOSITÓRIO-F97316?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório de demonstrações"></a>
+</p>
+
 <h1 align="center">Fábio Brito | AgentOStudio</h1>
 
 <p align="center">
@@ -16,6 +27,7 @@
 
   - [Conheça minha atuação](#01--sobre-mim)
   - [Veja o projeto principal](#03--projeto-principal)
+  - [Experimente as demonstrações](https://fabiobrito01.github.io/agentostudio-product-demos/)
   - [Explore o ecossistema](#04--ecossistema-em-desenvolvimento)
   - [Consulte as tecnologias](#05--tecnologias-que-utilizo)
   - [Acesse os canais de contato](#09--contato-e-presença-digital)
@@ -126,6 +138,7 @@ Transformar uma solução criada para uma necessidade concreta em um produto org
 
 | Projeto | Utilidade |
 |---|---|
+| [⭐ AgentOStudio Product Demos](https://fabiobrito01.github.io/agentostudio-product-demos/) | **Demonstrações públicas e interativas dos produtos privados** |
 | [AgentOS Mobile Kit](https://github.com/fabiobrito01/AgentOS-Mobile-Kit) | Ambiente profissional para Termux e Android |
 | [AgentOS Windows Toolkit](https://github.com/fabiobrito01/agentos-windows-toolkit) | Automação, manutenção e diagnóstico do Windows |
 | [AgentOS Local AI](https://github.com/fabiobrito01/agentos-local-ai-starter) | Assistente local e privado integrado ao Ollama |
