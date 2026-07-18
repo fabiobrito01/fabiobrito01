@@ -1,0 +1,14 @@
+name: Perfil
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar arquivos do perfil
+        run: |
+          test -s README.md
+          test -s assets/agentostudio-profile-banner.svg
+          grep -q 'agentostudio-product-demos' README.md

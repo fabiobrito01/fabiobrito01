@@ -136,16 +136,16 @@ Transformar uma solução criada para uma necessidade concreta em um produto org
 
 ### Projetos públicos em destaque
 
-| Projeto | Utilidade |
-|---|---|
-| [⭐ AgentOStudio Product Demos](https://fabiobrito01.github.io/agentostudio-product-demos/) | **Demonstrações públicas e interativas dos produtos privados** |
-| [AgentOS Mobile Kit](https://github.com/fabiobrito01/AgentOS-Mobile-Kit) | Ambiente profissional para Termux e Android |
-| [AgentOS Windows Toolkit](https://github.com/fabiobrito01/agentos-windows-toolkit) | Automação, manutenção e diagnóstico do Windows |
-| [AgentOS Local AI](https://github.com/fabiobrito01/agentos-local-ai-starter) | Assistente local e privado integrado ao Ollama |
-| [AgentOS Business Toolkit](https://github.com/fabiobrito01/agentos-business-toolkit) | Clientes e vendas offline para pequenos negócios |
-| [AgentOS Project Health](https://github.com/fabiobrito01/agentos-project-health) | Auditoria objetiva da qualidade de repositórios |
-| [AgentOS Secret Guard](https://github.com/fabiobrito01/agentos-secret-guard) | Detecção local de tokens e chaves antes do commit |
-| [AgentOS API Watch](https://github.com/fabiobrito01/agentos-api-watch) | Monitoramento leve de sites e APIs |
+| Projeto | Utilidade | Destaque atual |
+|---|---|---|
+| [⭐ AgentOStudio Product Demos](https://fabiobrito01.github.io/agentostudio-product-demos/) | **Demonstrações públicas e interativas dos produtos privados** | Showroom navegável com dados fictícios |
+| [AgentOS Mobile Kit](https://github.com/fabiobrito01/AgentOS-Mobile-Kit) | Ambiente profissional para Termux e Android | Diagnóstico, backup e GitHub no celular |
+| [AgentOS Windows Toolkit](https://github.com/fabiobrito01/agentos-windows-toolkit) | Automação, manutenção e diagnóstico do Windows | Catálogo web com mais de 60 utilitários |
+| [AgentOS Local AI](https://github.com/fabiobrito01/agentos-local-ai-starter) | Assistente local e privado integrado ao Ollama | Saúde do servidor e descoberta de modelos |
+| [AgentOS Business Toolkit](https://github.com/fabiobrito01/agentos-business-toolkit) | Clientes e vendas offline para pequenos negócios | Exportação CSV e relatórios locais |
+| [AgentOS Project Health](https://github.com/fabiobrito01/agentos-project-health) | Auditoria objetiva da qualidade de repositórios | Nota, nível e plano de melhorias |
+| [AgentOS Secret Guard](https://github.com/fabiobrito01/agentos-secret-guard) | Detecção local de tokens e chaves antes do commit | Linha exata sem expor o segredo |
+| [AgentOS API Watch](https://github.com/fabiobrito01/agentos-api-watch) | Monitoramento leve de sites e APIs | Retentativas e relatórios JSON |
 
 <details>
   <summary><strong>🏫 Gestão de Rotinas Escolares</strong></summary>
